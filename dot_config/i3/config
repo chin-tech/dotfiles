@@ -243,6 +243,7 @@ assign [class="install4j-burp-StartBurp"] $ws_office
 assign [class="Spotify"] $ws_music
 assign [class="discord"] $ws_trading
 assign [class="zoom"] $ws9
+assign [class="xfreerdp" title="FreeRDP: cw1.win.chin-tech.org"] $ws_notes
 ## Default Worksapce ##
 exec --no-startup-id i3-msg workspace $ws_terminals
 
