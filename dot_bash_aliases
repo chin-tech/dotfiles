@@ -69,7 +69,7 @@ function sms_steph () {
    kdeconnect-cli --send-sms "$1" --destination $_STEPH_PHONE --device 113fa78e352e44ee9090c95498580e50 --attachment "$2"
 }
 
-function icat() { chafa -f kitty $1 }
+function icat() { chafa -f kitty $1; }
 
 function update_discord() {
    curl "https://discord.com/api/download?platform=linux&format=tar.gz" -sL | sudo tar -xzf - -C /opt/discord --strip-components=1
