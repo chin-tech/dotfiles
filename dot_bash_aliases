@@ -30,6 +30,8 @@ alias john="/opt/john/run/john"
 alias tf="terraform"
 alias winrm="evil-winrm-py"
 
+alias f="$HOME/programming/budget/src/cli.py"
+
 # Time #
 alias utc="date -u '+%Y-%m-%d %H:%M:%S'"
 alias dtpdate="date +%Y-%m-%d\ %H:%M:%S.%N"
